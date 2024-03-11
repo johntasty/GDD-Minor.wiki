@@ -2,7 +2,7 @@
 
 This file should help get you started when using the interaction system.
 
-There are currently three scripts in this folder you can use to help make life a little easier:
+There are currently four scripts in this folder you can use to help make life a little easier:
 
 1. [Interactable](#interactable)
     - [Using the Interactable script](#using-the-interactable-script)
