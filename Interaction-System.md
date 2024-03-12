@@ -12,7 +12,10 @@ There are currently four scripts in this folder you can use to help make life a 
     - [Using the ProcedurallyAnimatableObject script](#using-the-procedurallyanimatableobject-script)
 4. [InteractionRaycast](#interactionraycast)
     - [Using the InteractionRaycast class](#using-the-interactionraycast-class)
-
+5. [InteractionCamera](#interactioncamera)
+    - [Using the Interactive-Camera object](#using-the-interactivecamera-object)
+5. [Foot-step Decal](#footstepDecal)
+    - [Using the Foot-Steps decal](#using-the-foot-stepsdecal)
 ---
 
 ## Interactable
@@ -152,3 +155,21 @@ public class PlayerController : MonoBehaviour
 ```
 
 Now, the player can interact with any object using the [Interactable](#interactable) component script!
+
+---
+## Interactioncamera
+
+The `Interactive Camera` object can be placed on any object that needs to be viewed closely or to shift the players camera. 
+---
+### Using the Interactive Camera
+
+Grab the LooAtTarget prefab and drop it in the scene, unpack the prefab completely, set up the virtual camera inside the prefab on where to look, the lens size etc. Drag your object ones you are done and turn it into a prefab, name it accordingly to what is looking at or its use. The prefab uses the trigger object interaction, a different interaction can be used from the interaction system above.
+---
+## Foot-step-Decal
+
+The `Decal_Prefab` object can be found in Navy/Prefabs. 
+---
+### Using the Foot-step-Decal
+
+Drag and drop in the scene the Decal_Prefab object. Make sure the z axis of the object is pointing to the point where you want the foot-step or any kind of drawing. Drag the object to intersect with the point in which you want it to appear. The material of the prefab has an exposed texture, drag the type of texture you want to appear in there, Scale controls the size of the texture that appears, Offset controls the position away from the center. Spam the decal as many times as you like. Create new materials for different textures by right clicking on the footprint graph and creating a new material.
+---
