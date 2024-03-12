@@ -157,19 +157,30 @@ public class PlayerController : MonoBehaviour
 Now, the player can interact with any object using the [Interactable](#interactable) component script!
 
 ---
-## InteractionCamera
+##  InteractionCamera
 
 The `Interactive Camera` object can be placed on any object that needs to be viewed closely or to shift the players camera. 
+
 ---
 ### Using the Interactive Camera
 
-Grab the LooAtTarget prefab and drop it in the scene, unpack the prefab completely, set up the virtual camera inside the prefab on where to look, the lens size etc. Drag your object ones you are done and turn it into a prefab, name it accordingly to what is looking at or its use. The prefab uses the trigger object interaction, a different interaction can be used from the interaction system above.
+Grab the LooAtTarget prefab and drop it in the scene, unpack the prefab completely, set up the virtual camera inside the prefab on where to look, 
+the lens size etc. Drag your object ones you are done and turn it into a prefab, name it accordingly to what is looking at or its use. 
+The prefab uses the trigger object interaction, a different interaction can be used from the interaction system above.
+
 ---
 ## FootStepDecal
 
 The `Decal_Prefab` object can be found in Navy/Prefabs. 
+
 ---
 ### Using the Foot-step-Decal
 
-Drag and drop in the scene the Decal_Prefab object. Make sure the z axis of the object is pointing to the point where you want the foot-step or any kind of drawing. Drag the object to intersect with the point in which you want it to appear. The material of the prefab has an exposed texture, drag the type of texture you want to appear in there, Scale controls the size of the texture that appears, Offset controls the position away from the center. Spam the decal as many times as you like. Create new materials for different textures by right clicking on the footprint graph and creating a new material.
+Drag and drop in the scene the Decal_Prefab object. Make sure the z axis of the object is pointing to the point where you want the foot-step,
+ or any kind of drawing. Drag the object to intersect with the point in which you want it to appear. 
+The material of the prefab has an exposed texture, drag the type of texture you want to appear in there, 
+Scale controls the size of the texture that appears, Offset controls the position away from the center. 
+Spam the decal as many times as you like. Create new materials for different textures by right clicking on the footprint graph and creating 
+a new material.
+
 ---
