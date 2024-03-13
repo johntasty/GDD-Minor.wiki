@@ -63,6 +63,8 @@ These events are also [UnityEvents](https://docs.unity3d.com/Manual/UnityEvents.
 Begin by creating an empty game object by right-clicking in the scene tree, then hit `Create Empty`. Name your object accordingly, then add a collider component (any shape should work).
 Place the collider in the correct spot and shape it as need be. You can check the option `Is Trigger`, but if you forget, the `TriggerObject` script will enable it for you.
 Next, add the `TriggerObject` script as a component. You should now see the three events mentioned earlier.
+At the top you will see a 'Tag Filter Array', click on the + to add the Things that should be able to interact with this object.
+Above each type of trigger a there is a checkmark to enable or disable the functionality. Tick the ones that you want untick the ones you don't.
 
 On how to use these events, please refer to [Using the Interactable script](#using-the-interactable-script).
 
@@ -130,13 +132,17 @@ public class PlayerController : MonoBehaviour
     // Next, we'll define the maximum distance the player can interact.
     public float maxInteractionDistance = 3f;
 
+    //Set up what layers the interactable objects are in
+    public LayerMask interactableLayers;
     // Last new field will be the InteractionRaycast itself.
     private InteractionRaycast _interactionRaycast;
 
+    private IObjectInteractable interactable = null;
+
     void Start()
     {
-        // In the start method, we'll initalize the raycast.
-        _interactionRaycast = new(playerCamera, maxInteractionDistance);
+        // In the start method, we'll initalize the raycast. Ray will only interact with the checked layers
+        _interactionRaycast = new(playerCamera, maxInteractionDistance, interactableLayers);
     }
 
     void Update()
@@ -145,7 +151,7 @@ public class PlayerController : MonoBehaviour
         // First we call the Cast method on the raycast.
         // Using the cast method also manages the hovering of objects. This is why we don't
         // first check if the player is pressing the interact action.
-        IObjectInteractable interactable = _interactionRaycast.Cast();
+        interactable = _interactionRaycast.Cast();
         // Then, we check if the raycast found an object we can interact with. If the player
         // is also pressing the interact button (in this case the 'E' button) we will call the `Interact()` method.
         if (interactable != null && Input.GetKeyDown(KeyCode.E))
