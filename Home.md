@@ -4,7 +4,7 @@ Here we can link our various systems and how to use them, so that others don't n
 
 **Navy pages:** 
 - [Interaction System](https://github.com/johntasty/GDD-Minor/wiki/Interaction-System)
-
+- [Post Process Effects](https://github.com/johntasty/GDD-Minor/wiki/Interaction-System)
 **Bordeaux pages:**
 
 **Lilac pages:**
