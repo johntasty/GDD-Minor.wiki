@@ -13,7 +13,7 @@ There are currently a number scripts in this folder you can use to help make lif
 4. [InteractionRaycast](#interactionraycast)
     - [Using the InteractionRaycast class](#using-the-interactionraycast-class)
 5. [InteractionCamera](#interactioncamera)
-    - [Using the Interactive-Camera object](#using-the-interactivecamera-object)
+    - [Using the Interactive-Camera object](#using-the-interactive-camera)
 6. [FootStepDecal](#footstepDecal)
     - [Using the Foot-Steps decal](#using-the-foot-step-decal)
 ---
