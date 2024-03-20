@@ -1,7 +1,6 @@
 # Health System
 A simple but extremely versatile Health System that can be used on both Enemies, the Player, and even environment assets!
-
-This versatility is due to utilizing Unity Events.
+It has a core health, damage and heal system, and utilizes Unity Events so that its endlessly versatile.
 
 # Base
 But first, the simple stuff. There is only two variables editable from the editor. Self explanatory, the amount of base health the unit has, and the invincibility time between hits. 
