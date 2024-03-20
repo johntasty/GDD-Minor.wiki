@@ -18,7 +18,8 @@ For example:
 * On Damage, you can link a particle system to the Unity Event, and make it play 
 * On Death, you can set it to destroy the object or, play an animation
 * You can even call functions on other scripts! So if you want to have a specific function called on player death (say, show “You Died” screen), that function can be in the Player script, and be called from the Unity Event
-+ A lot more! 
+
+Plus a lot more! 
 
 ![image](https://github.com/johntasty/GDD-Minor/assets/94906020/4f00ddc8-3116-44a8-a2be-b3e71a268c0d)
 
