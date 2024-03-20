@@ -8,7 +8,7 @@ First, the simple stuff. There are only two variables editable from the editor. 
 ![image](https://github.com/johntasty/GDD-Minor/assets/94906020/36b0fe39-8dfc-417d-abb4-c146b7e7e859)
 
 # Functions 
-In order to damage or heal a unit with this script by say, 10, simply call `health.DecreaseHealth(10)`or `health.IncreaseHealth(10)`respectively (after using GetComponent to get the health script. Heath is capped at the value set at Max Health, and if it goes below zero, Die is called. Which brings me to the second part of this script.
+In order to damage or heal a unit with this script by say, 10, simply call `health.DecreaseHealth(10)`or `health.IncreaseHealth(10)`respectively (after using GetComponent to get the health script). Health is capped at the value set at Max Health, and if it goes below zero, Die is called. Which brings me to the second part of this script.
 
 # Unity Events
 Instead of a simple function called when the player dies, I call a Unity Event. This allows this script to be used for all assets with health, and each have different behaviors. 
