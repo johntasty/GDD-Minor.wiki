@@ -2,7 +2,7 @@
 
 This file should help get you started when using the interaction system.
 
-There are currently four scripts in this folder you can use to help make life a little easier:
+There are currently a number scripts in this folder you can use to help make life a little easier:
 
 1. [Interactable](#interactable)
     - [Using the Interactable script](#using-the-interactable-script)
@@ -14,7 +14,7 @@ There are currently four scripts in this folder you can use to help make life a 
     - [Using the InteractionRaycast class](#using-the-interactionraycast-class)
 5. [InteractionCamera](#interactioncamera)
     - [Using the Interactive-Camera object](#using-the-interactivecamera-object)
-5. [FootStepDecal](#footstepDecal)
+6. [FootStepDecal](#footstepDecal)
     - [Using the Foot-Steps decal](#using-the-foot-stepsdecal)
 ---
 
