@@ -15,7 +15,7 @@ There are currently a number scripts in this folder you can use to help make lif
 5. [InteractionCamera](#interactioncamera)
     - [Using the Interactive-Camera object](#using-the-interactivecamera-object)
 6. [FootStepDecal](#footstepDecal)
-    - [Using the Foot-Steps decal](#using-the-foot-stepsdecal)
+    - [Using the Foot-Steps decal](#using-the-foot-step-decal)
 ---
 
 ## Interactable
