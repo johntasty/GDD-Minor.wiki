@@ -4,13 +4,8 @@ The purpose of this script is to ensure only a certain amount of enemies can be 
 
 # Token System:
 The amount of tokens can be set in the inspector, it dictates how many enemies can attack the player simulatneously
-` void RequestAttack()
-    {
-        if (enemyManager.RequestToken())
-        {
-            Attack();
-        }
-}`
+![image](https://github.com/johntasty/GDD-Minor/assets/94906020/feb1de6e-833d-4629-8344-43a1a705c01c)
+
 When an enemy wants to attack, they have to request a token, if the Manager has given out all attack tokens, then the enemy cannot attack and must wait until there is a token available.
 
 
