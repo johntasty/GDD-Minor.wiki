@@ -17,3 +17,5 @@ Once the enemy is done attacking, they must return the token so that another ene
 
 
 This will ensure we can easily control the difficulty and ensure the player is not overwhelmed
+
+-Peter
