@@ -211,4 +211,5 @@ Last, but most important, the pages. This is a list of strings. Simply click the
 
 The player can then use the buttons to navigate through the pages.
 
+If you really want to change the settings of the text properly, like font size, alignment, etc. Fold open the _**instanced**_ prefab, do not modify the prefab itself, as that will override it for all other books too. Find `BookUICanvas/Pages/Left/Content` and `BookUICanvas/Pages/Right/Content`. I would recommend selecting both `Content` objects, so you only have to modify the settings once. Then you can change any setting you want, except for one property: `Overflow`. Do **NOT** change this property, as it will break the two column setup. Keep in mind, the text and color will get overridden with whatever you have entered on the main book's game object.
 ---
