@@ -2,7 +2,7 @@
 
 This file should help get you started when using the interaction system.
 
-There are currently a number scripts in this folder you can use to help make life a little easier:
+There are currently a number scripts/prefabs you can use to help make life a little easier:
 
 1. [Interactable](#interactable)
     - [Using the Interactable script](#using-the-interactable-script)
@@ -16,6 +16,8 @@ There are currently a number scripts in this folder you can use to help make lif
     - [Using the Interactive-Camera object](#using-the-interactive-camera)
 6. [FootStepDecal](#footstepDecal)
     - [Using the Foot-Steps decal](#using-the-foot-step-decal)
+7. [LoreBookInteractable](#lorebookinteractable)
+    - [Using the lore books](#using-the-lore-books)
 ---
 
 ## Interactable
@@ -188,5 +190,25 @@ The material of the prefab has an exposed texture, drag the type of texture you 
 Scale controls the size of the texture that appears, Offset controls the position away from the center. 
 Spam the decal as many times as you like. Create new materials for different textures by right clicking on the footprint graph and creating 
 a new material.
+
+---
+## LoreBookInteractable
+
+This prefab can be found in `Navy/NavyPrefabs/Books`.<br>
+It can display text when interacted with. The camera will pan towards the book, which will then display the text. It supports having multiple pages.
+
+---
+### Using the lore books
+
+Instance the `LoreBookInteractable` prefab into the scene, and position how you want it. By default, the positve Z direction is upright for the text.<br>
+Next, you can change a couple things:
+- Font Color: Changes the color of the text in the book. Default white.
+- Page Background Color: Changes the color of the panel behind the text. Useful for areas where the text might not be too readable otherwise. Default transparent.
+- Fade In/Out Duration: These two settings control how long it takes for the text to fade in or out when starting or stopping the interaction.
+
+Last, but most important, the pages. This is a list of strings. Simply click the `+` icon to add a page. Here you can add in your text. With default text settings, it's recommended to keep it to a maximum of about 250 words, or 1400 characters. This allows for about 4 blank lines too. **Note:** Each page you add in the inspector will cover _both the left AND right_ side of the book. This is considered ONE page: <br>
+<img width=500 src="https://github.com/johntasty/GDD-Minor/assets/33959438/fed49185-7fc9-4498-815e-cbfe621ee6a3"/>
+
+The player can then use the buttons to navigate through the pages.
 
 ---
